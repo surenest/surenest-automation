@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SureNest Automation Dashboard</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:Arial,sans-serif;background:#06231a;color:#f5eeda;line-height:1.6}
+a{color:#e8c873;text-decoration:none}
+header{background:#04231a;border-bottom:3px solid #b98a2e;padding:22px 28px;display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap}
+.logo{font-size:26px;font-weight:900}.logo span{color:#e8c873}.logo small{display:block;font-size:10px;letter-spacing:.34em;color:#9fc7ae}
+.wrap{max-width:1080px;margin:0 auto;padding:34px 22px}
+h1{font-size:clamp(32px,5vw,52px)}h1 span{color:#e8c873}.sub{color:#b9cfbc;margin:10px 0 28px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px;margin-bottom:26px}
+.card{background:#083626;border:1px solid rgba(232,200,115,.4);border-radius:18px;padding:24px}
+.card .k{font-size:11px;letter-spacing:.26em;color:#c9a24b;font-weight:800;text-transform:uppercase}
+.card b{display:block;font-size:24px;margin:8px 0 4px}.card p{color:#cfe3d4;font-size:14px}
+h2{font-size:26px;color:#e8c873;margin:34px 0 14px}
+.task{display:flex;gap:14px;align-items:flex-start;background:#083626;border:1px solid rgba(232,200,115,.3);border-radius:14px;padding:15px 18px;margin-bottom:10px;cursor:pointer}
+.task input{width:20px;height:20px;margin-top:2px;accent-color:#b98a2e}.task.done span{text-decoration:line-through;color:#8fae97}
+.progress{height:14px;background:#04231a;border:1px solid rgba(232,200,115,.4);border-radius:999px;overflow:hidden;margin:14px 0 6px}
+#bar{height:100%;width:0;background:linear-gradient(90deg,#b98a2e,#e8c873);transition:width .3s}
+.links{display:flex;gap:12px;flex-wrap:wrap}.btn{border:1.5px solid #c9a24b;border-radius:999px;padding:12px 20px;font-weight:800;font-size:14px}
+.btn.primary{background:linear-gradient(135deg,#e8c873,#b98a2e);color:#06231a}
+footer{text-align:center;color:#8fae97;padding:34px 20px;font-size:13px;border-top:1px solid rgba(232,200,115,.25)}
+</style></head><body>
+<header><div class="logo">Sure<span>Nest</span> Automation<small>DAILY LEAD &amp; CONTENT SYSTEM</small></div><a class="btn primary" href="https://github.com/surenest/surenest-automation/actions">▶ Run / View Actions</a></header>
+<div class="wrap">
+<h1>Today at <span>SureNest</span></h1><p class="sub" id="today">Loading…</p>
+<div class="grid">
+<div class="card"><p class="k">Market Focus</p><b id="market">—</b><p>Rotates daily across Rewari, Dharuhera, Bawal, Gurugram &amp; Bhiwadi.</p></div>
+<div class="card"><p class="k">Content Theme</p><b id="theme">—</b><p id="idea">—</p></div>
+<div class="card"><p class="k">Automation</p><b>9:00 AM IST Daily</b><p>GitHub Actions generates the report and opens a reminder issue.</p></div>
+<div class="card"><p class="k">Progress</p><b id="pct">0%</b><div class="progress"><div id="bar"></div></div><p id="count">0 of 0 done</p></div>
+</div>
+<h2>📞 Lead Follow-up Checklist</h2><div id="leads"></div>
+<h2>📱 Content &amp; Social Checklist</h2><div id="content"></div>
+<h2>🔗 Quick Links</h2><div class="links">
+<a class="btn primary" href="https://wa.me/919802023536">WhatsApp 98020 23536</a>
+<a class="btn" href="https://github.com/surenest/surenest-automation/issues">Reminder Issues</a>
+<a class="btn" href="https://github.com/surenest/surenest-automation/tree/main/reports">Daily Reports</a>
+<a class="btn" href="https://surenest.in">surenest.in</a>
+<a class="btn" href="https://www.instagram.com/surenest.in/">Instagram @surenest.in</a>
+<a class="btn" href="https://surenest.github.io/">Gorav Veer Profile</a>
+</div></div>
+<footer>SureNest Private Limited, Rewari, Haryana — Sowing Trust, Growing Wealth</footer>
+<script>
+var markets=['Rewari','Dharuhera','Bawal','Gurugram','Bhiwadi'];
+var ideas=[['Sunday Q&A','Answer one common property question in a short post/story.'],['Market Monday','Post a Rewari market update: one area, price trend, one photo/reel.'],['Tip Tuesday','Share one buyer tip (documents, registry, loan, site-visit checklist).'],['Walkthrough Wednesday',"Post a site-visit walkthrough reel from today's market focus."],['Throwback Thursday','Share a past deal story or client testimonial (with permission).'],['Feature Friday','Feature one property/project with price, size and location.'],['Site-Visit Saturday','Invite followers to book weekend site visits on WhatsApp 98020 23536.']];
+var leadTasks=['Check WhatsApp (98020 23536) and reply to every new enquiry',"Follow up yesterday's hot leads (call, not just message)",'Follow up leads older than 3 days with a fresh property option','Update lead list: new / contacted / site visit / negotiation / closed',"Confirm today's site visits (time, location pin, client phone)",'Share 1-2 matching properties with each active buyer'];
+var contentTasks=["Post today's content idea on Instagram @surenest.in",'Cross-post to Facebook @surenest.in and LinkedIn','Upload/plan 1 YouTube video or Short @surenest','Pin/save 1 property image to Pinterest @surenest','Post 1 update on Twitter/X @surenest','Reply to all comments and DMs from yesterday'];
+var now=new Date();var key='surenest-'+now.toISOString().slice(0,10);var saved={};try{saved=JSON.parse(localStorage.getItem(key)||'{}');}catch(e){}
+document.getElementById('today').textContent=now.toLocaleDateString('en-IN',{weekday:'long',day:'numeric',month:'long',year:'numeric'});
+var doy=Math.floor((now-new Date(now.getFullYear(),0,0))/86400000);
+document.getElementById('market').textContent=markets[doy%markets.length];
+document.getElementById('theme').textContent=ideas[now.getDay()][0];
+document.getElementById('idea').textContent=ideas[now.getDay()][1];
+function render(id,tasks,prefix){var box=document.getElementById(id);tasks.forEach(function(t,i){var lab=document.createElement('label');lab.className='task'+(saved[prefix+i]?' done':'');var cb=document.createElement('input');cb.type='checkbox';cb.checked=!!saved[prefix+i];cb.onchange=function(){saved[prefix+i]=cb.checked;localStorage.setItem(key,JSON.stringify(saved));lab.classList.toggle('done',cb.checked);update();};var sp=document.createElement('span');sp.textContent=t;lab.appendChild(cb);lab.appendChild(sp);box.appendChild(lab);});}
+function update(){var total=leadTasks.length+contentTasks.length;var done=Object.keys(saved).filter(function(k){return saved[k];}).length;var pct=Math.round(done/total*100);document.getElementById('pct').textContent=pct+'%';document.getElementById('bar').style.width=pct+'%';document.getElementById('count').textContent=done+' of '+total+' done';}
+render('leads',leadTasks,'L');render('content',contentTasks,'C');update();
+</script></body></html>
