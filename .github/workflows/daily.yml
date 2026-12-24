@@ -1,0 +1,38 @@
+name: Daily Lead & Content Reminder
+
+on:
+  schedule:
+    # 03:30 UTC = 9:00 AM IST, every day
+    - cron: "30 3 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  issues: write
+
+jobs:
+  daily:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Generate daily checklist report
+        run: python3 scripts/daily_report.py
+
+      - name: Commit report
+        run: |
+          git config user.name "surenest-automation"
+          git config user.email "actions@github.com"
+          git add reports/
+          git diff --cached --quiet || git commit -m "Daily checklist report $(TZ=Asia/Kolkata date +%F)"
+          git push
+
+      - name: Open daily reminder issue
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          DATE=$(TZ=Asia/Kolkata date +%F)
+          gh issue create \
+            --title "Daily Lead & Content Reminder - $DATE" \
+            --body-file reports/latest.md
