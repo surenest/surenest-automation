@@ -22,7 +22,7 @@ h2{font-size:26px;color:#e8c873;margin:34px 0 14px}
 .links{display:flex;gap:12px;flex-wrap:wrap}.btn{border:1.5px solid #c9a24b;border-radius:999px;padding:12px 20px;font-weight:800;font-size:14px}
 .btn.primary{background:linear-gradient(135deg,#e8c873,#b98a2e);color:#06231a}
 footer{text-align:center;color:#8fae97;padding:34px 20px;font-size:13px;border-top:1px solid rgba(232,200,115,.25)}
-</style></head><body>
+</style><meta name="theme-color" content="#0a4d34"><link rel="manifest" href="manifest.webmanifest"><link rel="icon" href="icon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="https://surenest.github.io/surenest-logo-official.jpg"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="SureNest Auto"></head><body>
 <header><div class="logo">Sure<span>Nest</span> Automation<small>DAILY LEAD &amp; CONTENT SYSTEM</small></div><a class="btn primary" href="https://github.com/surenest/surenest-automation/actions">▶ Run / View Actions</a></header>
 <div class="wrap">
 <h1>Today at <span>SureNest</span></h1><p class="sub" id="today">Loading…</p>
@@ -57,4 +57,4 @@ document.getElementById('idea').textContent=ideas[now.getDay()][1];
 function render(id,tasks,prefix){var box=document.getElementById(id);tasks.forEach(function(t,i){var lab=document.createElement('label');lab.className='task'+(saved[prefix+i]?' done':'');var cb=document.createElement('input');cb.type='checkbox';cb.checked=!!saved[prefix+i];cb.onchange=function(){saved[prefix+i]=cb.checked;localStorage.setItem(key,JSON.stringify(saved));lab.classList.toggle('done',cb.checked);update();};var sp=document.createElement('span');sp.textContent=t;lab.appendChild(cb);lab.appendChild(sp);box.appendChild(lab);});}
 function update(){var total=leadTasks.length+contentTasks.length;var done=Object.keys(saved).filter(function(k){return saved[k];}).length;var pct=Math.round(done/total*100);document.getElementById('pct').textContent=pct+'%';document.getElementById('bar').style.width=pct+'%';document.getElementById('count').textContent=done+' of '+total+' done';}
 render('leads',leadTasks,'L');render('content',contentTasks,'C');update();
-</script></body></html>
+</script><button id="installApp" hidden style="position:fixed;right:16px;bottom:16px;z-index:99;background:#c99a2e;color:#fff;border:0;border-radius:999px;padding:14px 18px;font-weight:800;box-shadow:0 10px 24px rgba(0,0,0,.3);cursor:pointer">Install app</button><script>var deferredPrompt;window.addEventListener('beforeinstallprompt',function(e){e.preventDefault();deferredPrompt=e;document.getElementById('installApp').hidden=false});document.getElementById('installApp').addEventListener('click',function(){if(deferredPrompt){deferredPrompt.prompt();deferredPrompt=null;this.hidden=true}});if('serviceWorker' in navigator){navigator.serviceWorker.register('sw.js')}</script></body></html>
