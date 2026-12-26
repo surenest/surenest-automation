@@ -1,7 +1,7 @@
-# SureNest Daily Checklist - 2026-12-25 (Friday)
+# SureNest Daily Checklist - 2026-12-26 (Saturday)
 
-**Market focus today:** Bhiwadi
-**Content theme:** Feature Friday - Feature one property/project with price, size and location.
+**Market focus today:** Rewari
+**Content theme:** Site-Visit Saturday - Invite followers to book weekend site visits on WhatsApp 98020 23536.
 
 ## Lead follow-up
 - [ ] Check WhatsApp (98020 23536) and reply to every new enquiry
