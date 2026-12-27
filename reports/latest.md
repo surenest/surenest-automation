@@ -1,7 +1,7 @@
-# SureNest Daily Checklist - 2026-12-26 (Saturday)
+# SureNest Daily Checklist - 2026-12-27 (Sunday)
 
-**Market focus today:** Rewari
-**Content theme:** Site-Visit Saturday - Invite followers to book weekend site visits on WhatsApp 98020 23536.
+**Market focus today:** Dharuhera
+**Content theme:** Sunday Q&A - Answer one common property question in a short post/story.
 
 ## Lead follow-up
 - [ ] Check WhatsApp (98020 23536) and reply to every new enquiry
