@@ -1,7 +1,7 @@
-# SureNest Daily Checklist - 2026-12-28 (Monday)
+# SureNest Daily Checklist - 2026-12-29 (Tuesday)
 
-**Market focus today:** Bawal
-**Content theme:** Market Monday - Post a Rewari market update: one area, price trend, one photo/reel.
+**Market focus today:** Gurugram
+**Content theme:** Tip Tuesday - Share one buyer tip (documents, registry, loan, site-visit checklist).
 
 ## Lead follow-up
 - [ ] Check WhatsApp (98020 23536) and reply to every new enquiry
