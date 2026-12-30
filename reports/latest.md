@@ -1,7 +1,7 @@
-# SureNest Daily Checklist - 2026-12-29 (Tuesday)
+# SureNest Daily Checklist - 2026-12-30 (Wednesday)
 
-**Market focus today:** Gurugram
-**Content theme:** Tip Tuesday - Share one buyer tip (documents, registry, loan, site-visit checklist).
+**Market focus today:** Bhiwadi
+**Content theme:** Walkthrough Wednesday - Post a site-visit walkthrough reel from today's market focus.
 
 ## Lead follow-up
 - [ ] Check WhatsApp (98020 23536) and reply to every new enquiry
