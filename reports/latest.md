@@ -1,7 +1,7 @@
-# SureNest Daily Checklist - 2026-12-30 (Wednesday)
+# SureNest Daily Checklist - 2026-12-31 (Thursday)
 
-**Market focus today:** Bhiwadi
-**Content theme:** Walkthrough Wednesday - Post a site-visit walkthrough reel from today's market focus.
+**Market focus today:** Rewari
+**Content theme:** Throwback Thursday - Share a past deal story or client testimonial (with permission).
 
 ## Lead follow-up
 - [ ] Check WhatsApp (98020 23536) and reply to every new enquiry
