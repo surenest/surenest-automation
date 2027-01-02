@@ -1,7 +1,7 @@
-# SureNest Daily Checklist - 2027-01-01 (Friday)
+# SureNest Daily Checklist - 2027-01-02 (Saturday)
 
-**Market focus today:** Dharuhera
-**Content theme:** Feature Friday - Feature one property/project with price, size and location.
+**Market focus today:** Bawal
+**Content theme:** Site-Visit Saturday - Invite followers to book weekend site visits on WhatsApp 98020 23536.
 
 ## Lead follow-up
 - [ ] Check WhatsApp (98020 23536) and reply to every new enquiry
